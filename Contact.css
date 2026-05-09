@@ -1,0 +1,94 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.info-item svg {
+  color: var(--primary-color);
+}
+
+.social-links {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.social-links a {
+  font-size: 1.5rem;
+  color: var(--text-light);
+  transition: var(--transition);
+}
+
+.social-links a:hover:has(svg.fa-linkedin),
+.social-links a:hover:has(.fa-linkedin),
+.social-links a.linkedin:hover {
+  color: #0077b5;
+  transform: translateY(-2px);
+}
+
+.social-links a:hover:has(svg.fa-whatsapp),
+.social-links a:hover:has(.fa-whatsapp),
+.social-links a.whatsapp:hover {
+  color: #25D366;
+  transform: translateY(-2px);
+}
+
+.social-links a.email:hover,
+.social-links a:hover:has(.fa-envelope) {
+  color: #ea4335;
+  /* Google/Gmail Red */
+  transform: translateY(-2px);
+}
+
+
+.contact-form {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+input,
+textarea {
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  background: rgba(255, 255, 255, 0.8);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(0, 163, 255, 0.1);
+}
+
+.status-msg {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+@media (max-width: 968px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

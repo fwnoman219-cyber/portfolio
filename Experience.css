@@ -1,0 +1,79 @@
+.experience-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+}
+
+.col-title {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+}
+
+.col-title svg {
+  color: var(--primary-color);
+}
+
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+  border-left: 2px solid rgba(0, 163, 255, 0.2);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+.timeline-item .dot {
+  position: absolute;
+  left: -2.45rem;
+  top: 0.5rem;
+  width: 14px;
+  height: 14px;
+  background: var(--primary-color);
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+.timeline-content {
+  padding: 2rem;
+}
+
+.timeline-content .date {
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-content h4 {
+  font-size: 1.25rem;
+  margin-bottom: 0.3rem;
+}
+
+.timeline-content h5 {
+  font-weight: 500;
+  color: var(--text-light);
+  margin-bottom: 1rem;
+}
+
+.timeline-content p {
+  font-size: 0.95rem;
+  color: var(--text-light);
+}
+
+.grade {
+  font-weight: 600;
+  color: var(--primary-color) !important;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 968px) {
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+}

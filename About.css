@@ -1,0 +1,39 @@
+.section-title {
+  margin-bottom: 3rem;
+}
+
+.subtitle {
+  color: var(--primary-color);
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.section-title h2 {
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+.section-title h2 span {
+  color: var(--primary-color);
+}
+
+.about-content {
+  max-width: 800px;
+}
+
+.highlight-text {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 2rem;
+}
+
+.about-text {
+  color: var(--text-light);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+}
